@@ -11,7 +11,7 @@ app.use(cors());
 app.use("/",bfhl);
 
 app.get("/", (req, res) => {
-    res.send("Bajaj Finserv API test is running")
+    res.send("Bajaj API test is running")
 });
 
 app.listen(process.env.PORT, () => {
